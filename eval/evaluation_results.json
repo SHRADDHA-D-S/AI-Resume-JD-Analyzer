@@ -1,0 +1,201 @@
+{
+    "total_tests": 10,
+    "passed": 10,
+    "failed": 0,
+    "evaluation_accuracy": 100.0,
+    "results": [
+        {
+            "test_id": 1,
+            "status": "PASS",
+            "checks": {
+                "matched_skills": true,
+                "missing_skills": true,
+                "match_percentage": true
+            },
+            "expected_percentage": 66.67,
+            "actual_result": {
+                "matched_skills": [
+                    "python",
+                    "sql"
+                ],
+                "missing_skills": [
+                    "excel"
+                ],
+                "match_percentage": 66.67
+            }
+        },
+        {
+            "test_id": 2,
+            "status": "PASS",
+            "checks": {
+                "matched_skills": true,
+                "missing_skills": true,
+                "match_percentage": true
+            },
+            "expected_percentage": 100.0,
+            "actual_result": {
+                "matched_skills": [
+                    "numpy",
+                    "pandas",
+                    "python"
+                ],
+                "missing_skills": [],
+                "match_percentage": 100.0
+            }
+        },
+        {
+            "test_id": 3,
+            "status": "PASS",
+            "checks": {
+                "matched_skills": true,
+                "missing_skills": true,
+                "match_percentage": true
+            },
+            "expected_percentage": 0.0,
+            "actual_result": {
+                "matched_skills": [],
+                "missing_skills": [
+                    "python",
+                    "sql"
+                ],
+                "match_percentage": 0.0
+            }
+        },
+        {
+            "test_id": 4,
+            "status": "PASS",
+            "checks": {
+                "matched_skills": true,
+                "missing_skills": true,
+                "match_percentage": true
+            },
+            "expected_percentage": 50.0,
+            "actual_result": {
+                "matched_skills": [
+                    "python",
+                    "sql"
+                ],
+                "missing_skills": [
+                    "excel",
+                    "power bi"
+                ],
+                "match_percentage": 50.0
+            }
+        },
+        {
+            "test_id": 5,
+            "status": "PASS",
+            "checks": {
+                "matched_skills": true,
+                "missing_skills": true,
+                "match_percentage": true
+            },
+            "expected_percentage": 0.0,
+            "actual_result": {
+                "matched_skills": [],
+                "missing_skills": [],
+                "match_percentage": 0
+            }
+        },
+        {
+            "test_id": 6,
+            "status": "PASS",
+            "checks": {
+                "matched_skills": true,
+                "missing_skills": true,
+                "match_percentage": true
+            },
+            "expected_percentage": 0.0,
+            "actual_result": {
+                "matched_skills": [],
+                "missing_skills": [
+                    "python",
+                    "sql"
+                ],
+                "match_percentage": 0.0
+            }
+        },
+        {
+            "test_id": 7,
+            "status": "PASS",
+            "checks": {
+                "matched_skills": true,
+                "missing_skills": true,
+                "match_percentage": true
+            },
+            "expected_percentage": 60.0,
+            "actual_result": {
+                "matched_skills": [
+                    "excel",
+                    "python",
+                    "sql"
+                ],
+                "missing_skills": [
+                    "aws",
+                    "tableau"
+                ],
+                "match_percentage": 60.0
+            }
+        },
+        {
+            "test_id": 8,
+            "status": "PASS",
+            "checks": {
+                "matched_skills": true,
+                "missing_skills": true,
+                "match_percentage": true
+            },
+            "expected_percentage": 66.67,
+            "actual_result": {
+                "matched_skills": [
+                    "python",
+                    "sql"
+                ],
+                "missing_skills": [
+                    "excel"
+                ],
+                "match_percentage": 66.67
+            }
+        },
+        {
+            "test_id": 9,
+            "status": "PASS",
+            "checks": {
+                "matched_skills": true,
+                "missing_skills": true,
+                "match_percentage": true
+            },
+            "expected_percentage": 75.0,
+            "actual_result": {
+                "matched_skills": [
+                    "machine learning",
+                    "nlp",
+                    "python"
+                ],
+                "missing_skills": [
+                    "deep learning"
+                ],
+                "match_percentage": 75.0
+            }
+        },
+        {
+            "test_id": 10,
+            "status": "PASS",
+            "checks": {
+                "matched_skills": true,
+                "missing_skills": true,
+                "match_percentage": true
+            },
+            "expected_percentage": 100.0,
+            "actual_result": {
+                "matched_skills": [
+                    "excel",
+                    "power bi",
+                    "sql"
+                ],
+                "missing_skills": [],
+                "match_percentage": 100.0
+            }
+        }
+    ]
+}

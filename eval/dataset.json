@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": 1,
+    "resume_skills": ["Python", "SQL"],
+    "jd_skills": ["Python", "SQL", "Excel"],
+    "expected_matched": ["python", "sql"],
+    "expected_missing": ["excel"],
+    "expected_percentage": 66.67
+  },
+  {
+    "id": 2,
+    "resume_skills": ["Python", "Pandas", "NumPy"],
+    "jd_skills": ["Python", "Pandas", "NumPy"],
+    "expected_matched": ["numpy", "pandas", "python"],
+    "expected_missing": [],
+    "expected_percentage": 100.0
+  },
+  {
+    "id": 3,
+    "resume_skills": ["HTML", "CSS"],
+    "jd_skills": ["Python", "SQL"],
+    "expected_matched": [],
+    "expected_missing": ["python", "sql"],
+    "expected_percentage": 0.0
+  },
+  {
+    "id": 4,
+    "resume_skills": ["Python", "SQL"],
+    "jd_skills": ["Python", "SQL", "Excel", "Power BI"],
+    "expected_matched": ["python", "sql"],
+    "expected_missing": ["excel", "power bi"],
+    "expected_percentage": 50.0
+  },
+  {
+    "id": 5,
+    "resume_skills": ["Python", "Java"],
+    "jd_skills": [],
+    "expected_matched": [],
+    "expected_missing": [],
+    "expected_percentage": 0.0
+  },
+  {
+    "id": 6,
+    "resume_skills": [],
+    "jd_skills": ["Python", "SQL"],
+    "expected_matched": [],
+    "expected_missing": ["python", "sql"],
+    "expected_percentage": 0.0
+  },
+  {
+    "id": 7,
+    "resume_skills": ["Python", "SQL", "Excel"],
+    "jd_skills": ["Python", "SQL", "Excel", "Tableau", "AWS"],
+    "expected_matched": ["excel", "python", "sql"],
+    "expected_missing": ["aws", "tableau"],
+    "expected_percentage": 60.0
+  },
+  {
+    "id": 8,
+    "resume_skills": [" Python ", "PYTHON", "SQL"],
+    "jd_skills": ["python", "sql", "Excel"],
+    "expected_matched": ["python", "sql"],
+    "expected_missing": ["excel"],
+    "expected_percentage": 66.67
+  },
+  {
+    "id": 9,
+    "resume_skills": ["Python", "Machine Learning", "NLP"],
+    "jd_skills": ["Python", "Machine Learning", "NLP", "Deep Learning"],
+    "expected_matched": ["machine learning", "nlp", "python"],
+    "expected_missing": ["deep learning"],
+    "expected_percentage": 75.0
+  },
+  {
+    "id": 10,
+    "resume_skills": ["Power BI", "Excel", "SQL"],
+    "jd_skills": ["SQL", "Power BI", "Excel"],
+    "expected_matched": ["excel", "power bi", "sql"],
+    "expected_missing": [],
+    "expected_percentage": 100.0
+  }
+]
